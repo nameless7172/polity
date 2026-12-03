@@ -1,29 +1,29 @@
 {
- "generatedAt": "2026-12-01T23:19:47.794Z",
+ "generatedAt": "2026-12-03T04:28:12.750Z",
  "status": {
   "polls": {
    "ok": true,
-   "updatedAt": "2026-12-01T23:19:47.794Z"
+   "updatedAt": "2026-12-03T04:28:12.750Z"
   },
   "parliament": {
    "ok": true,
-   "updatedAt": "2026-12-01T23:19:47.794Z"
+   "updatedAt": "2026-12-03T04:28:12.750Z"
   },
   "leaders": {
    "ok": true,
-   "updatedAt": "2026-12-01T23:19:47.794Z"
+   "updatedAt": "2026-12-03T04:28:12.750Z"
   },
   "government": {
    "ok": true,
-   "updatedAt": "2026-12-01T23:19:47.794Z"
+   "updatedAt": "2026-12-03T04:28:12.750Z"
   },
   "election": {
    "ok": true,
-   "updatedAt": "2026-12-01T23:19:47.794Z"
+   "updatedAt": "2026-12-03T04:28:12.750Z"
   },
   "approval": {
    "ok": true,
-   "updatedAt": "2026-12-01T23:19:47.794Z"
+   "updatedAt": "2026-12-03T04:28:12.750Z"
   }
  },
  "polls": {
@@ -42,17 +42,17 @@
    "average": {
     "Marine Le Pen": 31.7,
     "Jean-Luc Mélenchon": 17.6,
-    "David Lisnard": 11.4,
+    "David Lisnard": 11.2,
     "Raphaël Glucksmann": 9.4,
-    "Édouard Philippe": 8,
+    "Édouard Philippe": 7.8,
     "Bruno Retailleau": 4.4,
-    "Gabriel Attal": 3.4,
+    "Gabriel Attal": 3.6,
     "Éric Zemmour": 2.8,
     "Teddy Riner": 2.5,
-    "Marine Tondelier": 2.2,
-    "Dominique de Villepin": 2,
+    "Marine Tondelier": 2.4,
+    "Dominique de Villepin": 2.2,
     "Fabien Roussel": 1.7,
-    "Nicolas Dupont-Aignan": 1.7,
+    "Nicolas Dupont-Aignan": 1.5,
     "Natacha Polony": 1.5,
     "Nathalie Arthaud": 0.8
    },
@@ -284,15 +284,15 @@
      "Nathalie Arthaud": 0.8,
      "Jean-Luc Mélenchon": 17.6,
      "Fabien Roussel": 1.7,
-     "Marine Tondelier": 2.2,
+     "Marine Tondelier": 2.4,
      "Raphaël Glucksmann": 9.4,
-     "Gabriel Attal": 3.4,
+     "Gabriel Attal": 3.6,
      "Teddy Riner": 2.5,
-     "Édouard Philippe": 8,
-     "Dominique de Villepin": 2,
-     "David Lisnard": 11.4,
+     "Édouard Philippe": 7.8,
+     "Dominique de Villepin": 2.2,
+     "David Lisnard": 11.2,
      "Bruno Retailleau": 4.4,
-     "Nicolas Dupont-Aignan": 1.7,
+     "Nicolas Dupont-Aignan": 1.5,
      "Marine Le Pen": 31.7,
      "Éric Zemmour": 2.8,
      "Natacha Polony": 1.5
@@ -300,6 +300,13 @@
    }
   ],
   "runoffs": [
+   {
+    "a": "Lisnard",
+    "b": "Le Pen",
+    "polls": 2,
+    "aPct": 46,
+    "bPct": 54
+   },
    {
     "a": "Mélenchon",
     "b": "Le Pen",
@@ -311,7 +318,7 @@
   "candidates": {
    "Marine Le Pen": "rn",
    "Jean-Luc Mélenchon": "lfi",
-   "David Lisnard": "unknown:New Energy (France)",
+   "David Lisnard": "unknown:Liberal Democracy (France)",
    "Raphaël Glucksmann": "dvg",
    "Édouard Philippe": "hor",
    "Bruno Retailleau": "lr",
@@ -535,7 +542,7 @@
   "secondRound": "2027-05-02"
  },
  "unknownParties": [
-  "New Energy (France)",
+  "Liberal Democracy (France)",
   "The Patriots (France)",
   "Popular Republican Union (2007)"
  ],
