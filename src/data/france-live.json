@@ -1,29 +1,29 @@
 {
- "generatedAt": "2026-12-03T04:28:12.750Z",
+ "generatedAt": "2026-12-05T13:55:40.663Z",
  "status": {
   "polls": {
    "ok": true,
-   "updatedAt": "2026-12-03T04:28:12.750Z"
+   "updatedAt": "2026-12-05T13:55:40.663Z"
   },
   "parliament": {
    "ok": true,
-   "updatedAt": "2026-12-03T04:28:12.750Z"
+   "updatedAt": "2026-12-05T13:55:40.663Z"
   },
   "leaders": {
    "ok": true,
-   "updatedAt": "2026-12-03T04:28:12.750Z"
+   "updatedAt": "2026-12-05T13:55:40.663Z"
   },
   "government": {
    "ok": true,
-   "updatedAt": "2026-12-03T04:28:12.750Z"
+   "updatedAt": "2026-12-05T13:55:40.663Z"
   },
   "election": {
    "ok": true,
-   "updatedAt": "2026-12-03T04:28:12.750Z"
+   "updatedAt": "2026-12-05T13:55:40.663Z"
   },
   "approval": {
    "ok": true,
-   "updatedAt": "2026-12-03T04:28:12.750Z"
+   "updatedAt": "2026-12-05T13:55:40.663Z"
   }
  },
  "polls": {
@@ -318,7 +318,7 @@
   "candidates": {
    "Marine Le Pen": "rn",
    "Jean-Luc Mélenchon": "lfi",
-   "David Lisnard": "unknown:Liberal Democracy (France)",
+   "David Lisnard": "unknown:New Energy (France)",
    "Raphaël Glucksmann": "dvg",
    "Édouard Philippe": "hor",
    "Bruno Retailleau": "lr",
@@ -542,7 +542,7 @@
   "secondRound": "2027-05-02"
  },
  "unknownParties": [
-  "Liberal Democracy (France)",
+  "New Energy (France)",
   "The Patriots (France)",
   "Popular Republican Union (2007)"
  ],
