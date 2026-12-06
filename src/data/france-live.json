@@ -1,29 +1,29 @@
 {
- "generatedAt": "2026-12-05T13:55:40.663Z",
+ "generatedAt": "2026-12-06T14:04:03.022Z",
  "status": {
   "polls": {
    "ok": true,
-   "updatedAt": "2026-12-05T13:55:40.663Z"
+   "updatedAt": "2026-12-06T14:04:03.022Z"
   },
   "parliament": {
    "ok": true,
-   "updatedAt": "2026-12-05T13:55:40.663Z"
+   "updatedAt": "2026-12-06T14:04:03.022Z"
   },
   "leaders": {
    "ok": true,
-   "updatedAt": "2026-12-05T13:55:40.663Z"
+   "updatedAt": "2026-12-06T14:04:03.022Z"
   },
   "government": {
    "ok": true,
-   "updatedAt": "2026-12-05T13:55:40.663Z"
+   "updatedAt": "2026-12-06T14:04:03.022Z"
   },
   "election": {
    "ok": true,
-   "updatedAt": "2026-12-05T13:55:40.663Z"
+   "updatedAt": "2026-12-06T14:04:03.022Z"
   },
   "approval": {
    "ok": true,
-   "updatedAt": "2026-12-05T13:55:40.663Z"
+   "updatedAt": "2026-12-06T14:04:03.022Z"
   }
  },
  "polls": {
@@ -303,9 +303,9 @@
    {
     "a": "Lisnard",
     "b": "Le Pen",
-    "polls": 2,
-    "aPct": 46,
-    "bPct": 54
+    "polls": 3,
+    "aPct": 47.3,
+    "bPct": 52.7
    },
    {
     "a": "Mélenchon",
