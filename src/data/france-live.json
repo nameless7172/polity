@@ -1,95 +1,78 @@
 {
- "generatedAt": "2026-12-06T14:04:03.022Z",
+ "generatedAt": "2026-12-07T16:30:33.689Z",
  "status": {
   "polls": {
    "ok": true,
-   "updatedAt": "2026-12-06T14:04:03.022Z"
+   "updatedAt": "2026-12-07T16:30:33.689Z"
   },
   "parliament": {
    "ok": true,
-   "updatedAt": "2026-12-06T14:04:03.022Z"
+   "updatedAt": "2026-12-07T16:30:33.689Z"
   },
   "leaders": {
    "ok": true,
-   "updatedAt": "2026-12-06T14:04:03.022Z"
+   "updatedAt": "2026-12-07T16:30:33.689Z"
   },
   "government": {
    "ok": true,
-   "updatedAt": "2026-12-06T14:04:03.022Z"
+   "updatedAt": "2026-12-07T16:30:33.689Z"
   },
   "election": {
    "ok": true,
-   "updatedAt": "2026-12-06T14:04:03.022Z"
+   "updatedAt": "2026-12-07T16:30:33.689Z"
   },
   "approval": {
    "ok": true,
-   "updatedAt": "2026-12-06T14:04:03.022Z"
+   "updatedAt": "2026-12-07T16:30:33.689Z"
   }
  },
  "polls": {
-  "asOf": "2026-11-30",
+  "asOf": "2026-12-03",
   "firstRound": {
-   "windowStart": "2026-11-17",
-   "windowEnd": "2026-11-30",
+   "windowStart": "2026-11-26",
+   "windowEnd": "2026-12-03",
    "pollCount": 5,
    "pollsters": [
     "Cluster17",
     "Harris Interactive",
     "Ifop",
-    "OpinionWay",
-    "YouGov"
+    "Ipsos",
+    "OpinionWay"
    ],
    "average": {
-    "Marine Le Pen": 31.7,
-    "Jean-Luc Mélenchon": 17.6,
-    "David Lisnard": 11.2,
-    "Raphaël Glucksmann": 9.4,
-    "Édouard Philippe": 7.8,
-    "Bruno Retailleau": 4.4,
-    "Gabriel Attal": 3.6,
-    "Éric Zemmour": 2.8,
-    "Teddy Riner": 2.5,
-    "Marine Tondelier": 2.4,
-    "Dominique de Villepin": 2.2,
+    "Marine Le Pen": 31.3,
+    "Jean-Luc Mélenchon": 17.5,
+    "David Lisnard": 13.5,
+    "Raphaël Glucksmann": 9.8,
+    "Édouard Philippe": 7.7,
+    "Bruno Retailleau": 4,
+    "Gabriel Attal": 3.8,
+    "Éric Zemmour": 3,
+    "Dominique de Villepin": 2.6,
+    "Marine Tondelier": 2.3,
     "Fabien Roussel": 1.7,
+    "Teddy Riner": 1.7,
     "Nicolas Dupont-Aignan": 1.5,
     "Natacha Polony": 1.5,
-    "Nathalie Arthaud": 0.8
+    "Nathalie Arthaud": 0.7
    },
    "fourWeeksAgo": {
-    "Nathalie Arthaud": 0.6,
-    "Jean-Luc Mélenchon": 17.3,
-    "Fabien Roussel": 1.8,
-    "Marine Tondelier": 2.3,
-    "Raphaël Glucksmann": 12.2,
-    "Édouard Philippe": 13.1,
-    "David Lisnard": 6.7,
-    "Bruno Retailleau": 5.9,
-    "Nicolas Dupont-Aignan": 1.6,
-    "Marine Le Pen": 34.1,
-    "Éric Zemmour": 4.4,
-    "Gabriel Attal": 4.3
+    "Nathalie Arthaud": 0.7,
+    "Jean-Luc Mélenchon": 18.3,
+    "Fabien Roussel": 2,
+    "Marine Tondelier": 2.7,
+    "Raphaël Glucksmann": 11.3,
+    "Édouard Philippe": 13.5,
+    "David Lisnard": 8,
+    "Bruno Retailleau": 4.5,
+    "Nicolas Dupont-Aignan": 1.3,
+    "Marine Le Pen": 35.3,
+    "Éric Zemmour": 4.2
    }
   },
   "trend": [
    {
-    "date": "2026-08-31",
-    "values": {
-     "Nathalie Arthaud": 1,
-     "Fabien Roussel": 2.7,
-     "Jean-Luc Mélenchon": 15.7,
-     "Raphaël Glucksmann": 12.2,
-     "Marine Tondelier": 3.2,
-     "Gabriel Attal": 11,
-     "Édouard Philippe": 15.5,
-     "Bruno Retailleau": 7.2,
-     "Nicolas Dupont-Aignan": 2.2,
-     "Marine Le Pen": 34.3,
-     "Éric Zemmour": 3.3
-    }
-   },
-   {
-    "date": "2026-09-07",
+    "date": "2026-09-03",
     "values": {
      "Nathalie Arthaud": 0.9,
      "Fabien Roussel": 2.5,
@@ -106,39 +89,39 @@
     }
    },
    {
-    "date": "2026-09-14",
+    "date": "2026-09-10",
     "values": {
-     "Nathalie Arthaud": 0.6,
-     "Jean-Luc Mélenchon": 16.2,
-     "Fabien Roussel": 2.1,
+     "Nathalie Arthaud": 0.8,
+     "Fabien Roussel": 2.3,
+     "Jean-Luc Mélenchon": 15.9,
+     "Raphaël Glucksmann": 10.5,
      "Marine Tondelier": 3.1,
-     "Raphaël Glucksmann": 10.4,
-     "Édouard Philippe": 15.1,
-     "Bruno Retailleau": 7.1,
-     "Nicolas Dupont-Aignan": 2.2,
-     "Marine Le Pen": 33.1,
-     "Éric Zemmour": 3.5,
+     "Édouard Philippe": 15.3,
+     "Bruno Retailleau": 7,
+     "Nicolas Dupont-Aignan": 2.3,
+     "Marine Le Pen": 33.3,
+     "Éric Zemmour": 3.6,
      "Gabriel Attal": 7.3
     }
    },
    {
-    "date": "2026-09-21",
+    "date": "2026-09-17",
     "values": {
-     "Nathalie Arthaud": 0.6,
-     "Jean-Luc Mélenchon": 16.3,
-     "Fabien Roussel": 1.9,
-     "Marine Tondelier": 2.9,
-     "Raphaël Glucksmann": 9.3,
-     "Gabriel Attal": 7.4,
-     "Édouard Philippe": 14.5,
+     "Nathalie Arthaud": 0.5,
+     "Jean-Luc Mélenchon": 16.5,
+     "Fabien Roussel": 2.1,
+     "Marine Tondelier": 3.1,
+     "Raphaël Glucksmann": 10.1,
+     "Gabriel Attal": 7.3,
+     "Édouard Philippe": 15.4,
      "Bruno Retailleau": 7.3,
      "Nicolas Dupont-Aignan": 2.2,
      "Marine Le Pen": 33,
-     "Éric Zemmour": 3.9
+     "Éric Zemmour": 3.7
     }
    },
    {
-    "date": "2026-09-28",
+    "date": "2026-09-24",
     "values": {
      "Nathalie Arthaud": 0.8,
      "Jean-Luc Mélenchon": 17,
@@ -154,7 +137,26 @@
     }
    },
    {
-    "date": "2026-10-12",
+    "date": "2026-10-01",
+    "values": {
+     "Nathalie Arthaud": 0.8,
+     "Jean-Luc Mélenchon": 15.3,
+     "Fabien Roussel": 1.7,
+     "François Ruffin": 2.5,
+     "Marine Tondelier": 2.7,
+     "Raphaël Glucksmann": 8,
+     "Gabriel Attal": 6.7,
+     "Édouard Philippe": 12.7,
+     "Dominique de Villepin": 2,
+     "David Lisnard": 2.8,
+     "Bruno Retailleau": 6.3,
+     "Nicolas Dupont-Aignan": 1.7,
+     "Marine Le Pen": 33,
+     "Éric Zemmour": 4.7
+    }
+   },
+   {
+    "date": "2026-10-08",
     "values": {
      "Nathalie Arthaud": 0.7,
      "Jean-Luc Mélenchon": 16.7,
@@ -170,25 +172,24 @@
     }
    },
    {
-    "date": "2026-10-19",
+    "date": "2026-10-15",
     "values": {
      "Nathalie Arthaud": 0.6,
-     "Jean-Luc Mélenchon": 16,
+     "Jean-Luc Mélenchon": 16.3,
      "Fabien Roussel": 1.8,
      "Marine Tondelier": 2.7,
-     "Raphaël Glucksmann": 11.8,
-     "Édouard Philippe": 13.6,
+     "Raphaël Glucksmann": 11.2,
+     "Édouard Philippe": 13.3,
      "Bruno Retailleau": 6.1,
-     "Nicolas Dupont-Aignan": 1.8,
-     "Marine Le Pen": 33.9,
-     "Éric Zemmour": 3.9,
-     "Gabriel Attal": 5,
-     "David Lisnard": 5.3,
-     "Dominique de Villepin": 1.5
+     "Nicolas Dupont-Aignan": 1.7,
+     "Marine Le Pen": 34.2,
+     "Éric Zemmour": 4.1,
+     "Gabriel Attal": 5.3,
+     "David Lisnard": 5.3
     }
    },
    {
-    "date": "2026-10-26",
+    "date": "2026-10-22",
     "values": {
      "Nathalie Arthaud": 0.5,
      "Jean-Luc Mélenchon": 16.1,
@@ -206,24 +207,25 @@
     }
    },
    {
-    "date": "2026-11-02",
+    "date": "2026-10-29",
     "values": {
-     "Nathalie Arthaud": 0.6,
-     "Jean-Luc Mélenchon": 17.3,
+     "Nathalie Arthaud": 0.5,
+     "Jean-Luc Mélenchon": 16.6,
      "Fabien Roussel": 1.8,
-     "Marine Tondelier": 2.3,
-     "Raphaël Glucksmann": 12.2,
-     "Édouard Philippe": 13.1,
-     "David Lisnard": 6.7,
-     "Bruno Retailleau": 5.9,
-     "Nicolas Dupont-Aignan": 1.6,
-     "Marine Le Pen": 34.1,
-     "Éric Zemmour": 4.4,
-     "Gabriel Attal": 4.3
+     "Marine Tondelier": 2.4,
+     "Raphaël Glucksmann": 12.6,
+     "Édouard Philippe": 13.4,
+     "Dominique de Villepin": 1.5,
+     "Bruno Retailleau": 6,
+     "Nicolas Dupont-Aignan": 1.7,
+     "Marine Le Pen": 33.9,
+     "Éric Zemmour": 4.1,
+     "Gabriel Attal": 4.3,
+     "David Lisnard": 6.4
     }
    },
    {
-    "date": "2026-11-09",
+    "date": "2026-11-05",
     "values": {
      "Nathalie Arthaud": 0.7,
      "Jean-Luc Mélenchon": 18.3,
@@ -239,27 +241,26 @@
     }
    },
    {
-    "date": "2026-11-16",
+    "date": "2026-11-12",
     "values": {
      "Nathalie Arthaud": 0.8,
-     "Jean-Luc Mélenchon": 17.6,
-     "Fabien Roussel": 1.6,
+     "Jean-Luc Mélenchon": 17.8,
+     "Fabien Roussel": 1.7,
      "Marine Tondelier": 2.4,
-     "Raphaël Glucksmann": 10.2,
-     "Édouard Philippe": 11.6,
-     "Nicolas Dupont-Aignan": 1.6,
-     "Marine Le Pen": 32.3,
-     "Éric Zemmour": 3.1,
+     "Raphaël Glucksmann": 10.6,
+     "Édouard Philippe": 12.4,
+     "Nicolas Dupont-Aignan": 1.5,
+     "Marine Le Pen": 32.6,
+     "Éric Zemmour": 3.2,
      "Dominique de Villepin": 1.5,
-     "David Lisnard": 8.7,
-     "Bruno Retailleau": 4.3,
-     "Gabriel Attal": 3.5,
-     "Natacha Polony": 1.8,
-     "Teddy Riner": 3.6
+     "David Lisnard": 9,
+     "Bruno Retailleau": 4.5,
+     "Gabriel Attal": 3,
+     "Teddy Riner": 3
     }
    },
    {
-    "date": "2026-11-23",
+    "date": "2026-11-19",
     "values": {
      "Nathalie Arthaud": 0.8,
      "Jean-Luc Mélenchon": 17.3,
@@ -279,22 +280,42 @@
     }
    },
    {
-    "date": "2026-11-30",
+    "date": "2026-11-26",
     "values": {
      "Nathalie Arthaud": 0.8,
-     "Jean-Luc Mélenchon": 17.6,
+     "Jean-Luc Mélenchon": 17.5,
      "Fabien Roussel": 1.7,
-     "Marine Tondelier": 2.4,
-     "Raphaël Glucksmann": 9.4,
-     "Gabriel Attal": 3.6,
-     "Teddy Riner": 2.5,
-     "Édouard Philippe": 7.8,
-     "Dominique de Villepin": 2.2,
-     "David Lisnard": 11.2,
-     "Bruno Retailleau": 4.4,
+     "Natacha Polony": 1.5,
+     "Marine Tondelier": 2.5,
+     "Raphaël Glucksmann": 9.6,
+     "Gabriel Attal": 3.9,
+     "Teddy Riner": 3.3,
+     "Édouard Philippe": 8.4,
+     "David Lisnard": 9.5,
+     "Bruno Retailleau": 4.5,
+     "Nicolas Dupont-Aignan": 1.6,
+     "Marine Le Pen": 31.3,
+     "Éric Zemmour": 3,
+     "Dominique de Villepin": 2.1
+    }
+   },
+   {
+    "date": "2026-12-03",
+    "values": {
+     "Nathalie Arthaud": 0.7,
+     "Jean-Luc Mélenchon": 17.5,
+     "Fabien Roussel": 1.7,
+     "Marine Tondelier": 2.3,
+     "Raphaël Glucksmann": 9.8,
+     "Gabriel Attal": 3.8,
+     "Teddy Riner": 1.7,
+     "Édouard Philippe": 7.7,
+     "Dominique de Villepin": 2.6,
+     "David Lisnard": 13.5,
+     "Bruno Retailleau": 4,
      "Nicolas Dupont-Aignan": 1.5,
-     "Marine Le Pen": 31.7,
-     "Éric Zemmour": 2.8,
+     "Marine Le Pen": 31.3,
+     "Éric Zemmour": 3,
      "Natacha Polony": 1.5
     }
    }
@@ -310,9 +331,9 @@
    {
     "a": "Mélenchon",
     "b": "Le Pen",
-    "polls": 3,
-    "aPct": 34.7,
-    "bPct": 65.3
+    "polls": 4,
+    "aPct": 33.8,
+    "bPct": 66.3
    }
   ],
   "candidates": {
@@ -324,10 +345,10 @@
    "Bruno Retailleau": "lr",
    "Gabriel Attal": "re",
    "Éric Zemmour": "rec",
-   "Teddy Riner": "ind",
-   "Marine Tondelier": "le",
    "Dominique de Villepin": "ur",
+   "Marine Tondelier": "le",
    "Fabien Roussel": "pcf",
+   "Teddy Riner": "ind",
    "Nicolas Dupont-Aignan": "dlf",
    "Natacha Polony": "pd",
    "Nathalie Arthaud": "lo"
