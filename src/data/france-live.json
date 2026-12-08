@@ -1,29 +1,30 @@
 {
- "generatedAt": "2026-12-07T16:30:33.689Z",
+ "generatedAt": "2026-12-08T16:05:38.693Z",
  "status": {
   "polls": {
    "ok": true,
-   "updatedAt": "2026-12-07T16:30:33.689Z"
+   "updatedAt": "2026-12-08T16:05:38.693Z"
   },
   "parliament": {
    "ok": true,
-   "updatedAt": "2026-12-07T16:30:33.689Z"
+   "updatedAt": "2026-12-08T16:05:38.693Z"
   },
   "leaders": {
    "ok": true,
-   "updatedAt": "2026-12-07T16:30:33.689Z"
+   "updatedAt": "2026-12-08T16:05:38.693Z"
   },
   "government": {
-   "ok": true,
-   "updatedAt": "2026-12-07T16:30:33.689Z"
+   "ok": false,
+   "error": "502 for https://query.wikidata.org/sparql?query=SELECT%20%3FgovLabel%20%3Finception%20%3Farticle%20WHERE%20%7B%0A%20%20%20%20%3Fgov%20wdt%3AP31%20%3Fclass%20%3B%20wdt%3AP17%20wd%3AQ142%20%3B%20wdt%3AP571%20%3Finception%20.%0A%20%20%20%20%3Fclass%20rdfs%3Alabel%20%22Government%20of%20the%20French%20Republic%22%40en%20.%0A%20%20%20%20FILTER%20NOT%20EXISTS%20%7B%20%3Fgov%20wdt%3AP576%20%3Fdissolved%20%7D%0A%20%20%20%20%3Farticle%20schema%3Aabout%20%3Fgov%20%3B%20schema%3AisPartOf%20%3Chttps%3A%2F%2Fen.wikipedia.org%2F%3E%20.%0A%20%20%20%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22.%20%7D%0A%20%20%7D%20ORDER%20BY%20DESC(%3Finception)%20LIMIT%201",
+   "lastGood": "2026-12-07T16:30:33.689Z"
   },
   "election": {
    "ok": true,
-   "updatedAt": "2026-12-07T16:30:33.689Z"
+   "updatedAt": "2026-12-08T16:05:38.693Z"
   },
   "approval": {
    "ok": true,
-   "updatedAt": "2026-12-07T16:30:33.689Z"
+   "updatedAt": "2026-12-08T16:05:38.693Z"
   }
  },
  "polls": {
@@ -31,30 +32,30 @@
   "firstRound": {
    "windowStart": "2026-11-26",
    "windowEnd": "2026-12-03",
-   "pollCount": 5,
+   "pollCount": 6,
    "pollsters": [
     "Cluster17",
     "Harris Interactive",
     "Ifop",
     "Ipsos",
+    "Odoxa",
     "OpinionWay"
    ],
    "average": {
-    "Marine Le Pen": 31.3,
-    "Jean-Luc Mélenchon": 17.5,
+    "Marine Le Pen": 32.3,
+    "Jean-Luc Mélenchon": 18.1,
     "David Lisnard": 13.5,
-    "Raphaël Glucksmann": 9.8,
-    "Édouard Philippe": 7.7,
+    "Raphaël Glucksmann": 10.3,
+    "Édouard Philippe": 9,
     "Bruno Retailleau": 4,
     "Gabriel Attal": 3.8,
-    "Éric Zemmour": 3,
+    "Éric Zemmour": 3.3,
     "Dominique de Villepin": 2.6,
-    "Marine Tondelier": 2.3,
-    "Fabien Roussel": 1.7,
-    "Teddy Riner": 1.7,
-    "Nicolas Dupont-Aignan": 1.5,
-    "Natacha Polony": 1.5,
-    "Nathalie Arthaud": 0.7
+    "Marine Tondelier": 2.1,
+    "Teddy Riner": 1.9,
+    "Fabien Roussel": 1.6,
+    "Nicolas Dupont-Aignan": 1.6,
+    "Nathalie Arthaud": 0.8
    },
    "fourWeeksAgo": {
     "Nathalie Arthaud": 0.7,
@@ -302,21 +303,20 @@
    {
     "date": "2026-12-03",
     "values": {
-     "Nathalie Arthaud": 0.7,
-     "Jean-Luc Mélenchon": 17.5,
-     "Fabien Roussel": 1.7,
-     "Marine Tondelier": 2.3,
-     "Raphaël Glucksmann": 9.8,
+     "Nathalie Arthaud": 0.8,
+     "Jean-Luc Mélenchon": 18.1,
+     "Fabien Roussel": 1.6,
+     "Marine Tondelier": 2.1,
+     "Raphaël Glucksmann": 10.3,
      "Gabriel Attal": 3.8,
-     "Teddy Riner": 1.7,
-     "Édouard Philippe": 7.7,
+     "Teddy Riner": 1.9,
+     "Édouard Philippe": 9,
      "Dominique de Villepin": 2.6,
      "David Lisnard": 13.5,
      "Bruno Retailleau": 4,
-     "Nicolas Dupont-Aignan": 1.5,
-     "Marine Le Pen": 31.3,
-     "Éric Zemmour": 3,
-     "Natacha Polony": 1.5
+     "Nicolas Dupont-Aignan": 1.6,
+     "Marine Le Pen": 32.3,
+     "Éric Zemmour": 3.3
     }
    }
   ],
@@ -324,9 +324,9 @@
    {
     "a": "Lisnard",
     "b": "Le Pen",
-    "polls": 3,
-    "aPct": 47.3,
-    "bPct": 52.7
+    "polls": 4,
+    "aPct": 48.8,
+    "bPct": 51.3
    },
    {
     "a": "Mélenchon",
@@ -347,10 +347,9 @@
    "Éric Zemmour": "rec",
    "Dominique de Villepin": "ur",
    "Marine Tondelier": "le",
-   "Fabien Roussel": "pcf",
    "Teddy Riner": "ind",
+   "Fabien Roussel": "pcf",
    "Nicolas Dupont-Aignan": "dlf",
-   "Natacha Polony": "pd",
    "Nathalie Arthaud": "lo"
   }
  },
