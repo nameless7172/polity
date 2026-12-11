@@ -1,29 +1,29 @@
 {
- "generatedAt": "2026-12-10T20:26:09.187Z",
+ "generatedAt": "2026-12-11T21:34:13.833Z",
  "status": {
   "polls": {
    "ok": true,
-   "updatedAt": "2026-12-10T20:26:09.187Z"
+   "updatedAt": "2026-12-11T21:34:13.833Z"
   },
   "parliament": {
    "ok": true,
-   "updatedAt": "2026-12-10T20:26:09.187Z"
+   "updatedAt": "2026-12-11T21:34:13.833Z"
   },
   "leaders": {
    "ok": true,
-   "updatedAt": "2026-12-10T20:26:09.187Z"
+   "updatedAt": "2026-12-11T21:34:13.833Z"
   },
   "government": {
    "ok": true,
-   "updatedAt": "2026-12-10T20:26:09.187Z"
+   "updatedAt": "2026-12-11T21:34:13.833Z"
   },
   "election": {
    "ok": true,
-   "updatedAt": "2026-12-10T20:26:09.187Z"
+   "updatedAt": "2026-12-11T21:34:13.833Z"
   },
   "approval": {
    "ok": true,
-   "updatedAt": "2026-12-10T20:26:09.187Z"
+   "updatedAt": "2026-12-11T21:34:13.833Z"
   }
  },
  "polls": {
@@ -31,7 +31,7 @@
   "firstRound": {
    "windowStart": "2026-11-26",
    "windowEnd": "2026-12-09",
-   "pollCount": 7,
+   "pollCount": 8,
    "pollsters": [
     "Cluster17",
     "Harris Interactive",
@@ -42,19 +42,19 @@
     "Opinionway"
    ],
    "average": {
-    "Marine Le Pen": 32.5,
-    "Jean-Luc Mélenchon": 17.9,
-    "David Lisnard": 13.9,
+    "Marine Le Pen": 32.4,
+    "Jean-Luc Mélenchon": 18,
+    "David Lisnard": 14.5,
     "Raphaël Glucksmann": 10.6,
-    "Édouard Philippe": 9,
-    "Gabriel Attal": 3.8,
-    "Bruno Retailleau": 3.8,
+    "Édouard Philippe": 8.8,
+    "Gabriel Attal": 3.6,
+    "Bruno Retailleau": 3.5,
     "Éric Zemmour": 3.3,
-    "Dominique de Villepin": 2.5,
+    "Dominique de Villepin": 2.4,
     "Marine Tondelier": 1.9,
     "Teddy Riner": 1.8,
-    "Fabien Roussel": 1.5,
-    "Nicolas Dupont-Aignan": 1.5,
+    "Fabien Roussel": 1.6,
+    "Nicolas Dupont-Aignan": 1.4,
     "Nathalie Arthaud": 0.8
    },
    "fourWeeksAgo": {
@@ -327,18 +327,18 @@
     "date": "2026-12-09",
     "values": {
      "Nathalie Arthaud": 0.8,
-     "Jean-Luc Mélenchon": 17.9,
-     "Fabien Roussel": 1.5,
+     "Jean-Luc Mélenchon": 18,
+     "Fabien Roussel": 1.6,
      "Marine Tondelier": 1.9,
      "Raphaël Glucksmann": 10.6,
-     "Gabriel Attal": 3.8,
+     "Gabriel Attal": 3.6,
      "Teddy Riner": 1.8,
-     "Édouard Philippe": 9,
-     "Dominique de Villepin": 2.5,
-     "David Lisnard": 13.9,
-     "Bruno Retailleau": 3.8,
-     "Nicolas Dupont-Aignan": 1.5,
-     "Marine Le Pen": 32.5,
+     "Édouard Philippe": 8.8,
+     "Dominique de Villepin": 2.4,
+     "David Lisnard": 14.5,
+     "Bruno Retailleau": 3.5,
+     "Nicolas Dupont-Aignan": 1.4,
+     "Marine Le Pen": 32.4,
      "Éric Zemmour": 3.3
     }
    }
