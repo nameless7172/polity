@@ -1,29 +1,30 @@
 {
- "generatedAt": "2026-12-11T21:34:13.833Z",
+ "generatedAt": "2026-12-13T19:37:50.097Z",
  "status": {
   "polls": {
-   "ok": true,
-   "updatedAt": "2026-12-11T21:34:13.833Z"
+   "ok": false,
+   "error": "first-round average sums to 107.7%",
+   "lastGood": "2026-12-11T21:34:13.833Z"
   },
   "parliament": {
    "ok": true,
-   "updatedAt": "2026-12-11T21:34:13.833Z"
+   "updatedAt": "2026-12-13T19:37:50.097Z"
   },
   "leaders": {
    "ok": true,
-   "updatedAt": "2026-12-11T21:34:13.833Z"
+   "updatedAt": "2026-12-13T19:37:50.097Z"
   },
   "government": {
    "ok": true,
-   "updatedAt": "2026-12-11T21:34:13.833Z"
+   "updatedAt": "2026-12-13T19:37:50.097Z"
   },
   "election": {
    "ok": true,
-   "updatedAt": "2026-12-11T21:34:13.833Z"
+   "updatedAt": "2026-12-13T19:37:50.097Z"
   },
   "approval": {
    "ok": true,
-   "updatedAt": "2026-12-11T21:34:13.833Z"
+   "updatedAt": "2026-12-13T19:37:50.097Z"
   }
  },
  "polls": {
