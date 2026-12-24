@@ -1,29 +1,29 @@
 {
- "generatedAt": "2026-12-22T12:18:57.619Z",
+ "generatedAt": "2026-12-24T12:00:11.240Z",
  "status": {
   "polls": {
    "ok": true,
-   "updatedAt": "2026-12-22T12:18:57.619Z"
+   "updatedAt": "2026-12-24T12:00:11.240Z"
   },
   "parliament": {
    "ok": true,
-   "updatedAt": "2026-12-22T12:18:57.619Z"
+   "updatedAt": "2026-12-24T12:00:11.240Z"
   },
   "leaders": {
    "ok": true,
-   "updatedAt": "2026-12-22T12:18:57.619Z"
+   "updatedAt": "2026-12-24T12:00:11.240Z"
   },
   "government": {
    "ok": true,
-   "updatedAt": "2026-12-22T12:18:57.619Z"
+   "updatedAt": "2026-12-24T12:00:11.240Z"
   },
   "election": {
    "ok": true,
-   "updatedAt": "2026-12-22T12:18:57.619Z"
+   "updatedAt": "2026-12-24T12:00:11.240Z"
   },
   "approval": {
    "ok": true,
-   "updatedAt": "2026-12-22T12:18:57.619Z"
+   "updatedAt": "2026-12-24T12:00:11.240Z"
   }
  },
  "polls": {
@@ -598,8 +598,8 @@
   ]
  },
  "election": {
-  "firstRound": "2027-04-18",
-  "secondRound": "2027-05-02"
+  "firstRound": "2027-04-11",
+  "secondRound": "2027-04-25"
  },
  "unknownParties": [
   "Union for French Democracy",
